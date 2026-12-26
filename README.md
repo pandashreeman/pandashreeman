@@ -23,7 +23,6 @@ I enjoy building practical projects, exploring new technologies, and developing 
 - SQL
 - HTML
 - CSS
-- JavaScript
 
 ### AI & Machine Learning
 - Machine Learning
